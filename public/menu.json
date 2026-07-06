@@ -1,0 +1,386 @@
+{
+  "categories": [
+    {
+      "id": "platos-a-la-carta",
+      "name": "Platos a la Carta",
+      "description": "Platos criollos, amazónicos y chiferos de consumo individual, con opciones de chaufa, saltados, carnes, paiche, cecina, aeropuerto y preparaciones contundentes.",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "alitas",
+      "name": "Alitas",
+      "description": "Alitas servidas con chaufa, papas fritas y ensalada, con sabores a elección como acevichadas, BBQ, búfalo, salsa de cocona y arrebozadas.",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "pollo-broaster",
+      "name": "Pollo Broaster",
+      "description": "Presas de pollo broaster económicas y crocantes, orientadas a consumo rápido e individual.",
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "caldo-de-gallina",
+      "name": "Caldo de Gallina",
+      "description": "Caldos caseros y populares de gallina, servidos por tipo de presa.",
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bebidas-heladas",
+      "name": "Bebidas Heladas",
+      "description": "Bebidas frías personales, familiares y refrescos para acompañar platos a la carta, broaster, alitas y caldos.",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "items": [
+    {
+      "id": "1",
+      "category": "platos-a-la-carta",
+      "name": "Arroz Chaufa de Pollo",
+      "description": "Arroz chaufa preparado con pollo.",
+      "price": 12.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "2",
+      "category": "platos-a-la-carta",
+      "name": "Arroz Chaufa de Res",
+      "description": "Arroz chaufa preparado con carne de res.",
+      "price": 12.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "3",
+      "category": "platos-a-la-carta",
+      "name": "Arroz Chaufa Amazónico",
+      "description": "Chaufa de estilo amazónico.",
+      "price": 18.00,
+      "image": "",
+      "labels": ["Recomendado"],
+      "available": true
+    },
+    {
+      "id": "4",
+      "category": "platos-a-la-carta",
+      "name": "Lomo Saltado",
+      "description": "Clásico lomo saltado de estilo criollo.",
+      "price": 15.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "5",
+      "category": "platos-a-la-carta",
+      "name": "Saltado de Pollo",
+      "description": "Pollo saltado de estilo criollo.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "6",
+      "category": "platos-a-la-carta",
+      "name": "Tallarín Saltado de Carne",
+      "description": "Tallarín saltado preparado con carne.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "7",
+      "category": "platos-a-la-carta",
+      "name": "Tallarín Saltado de Pollo",
+      "description": "Tallarín saltado preparado con pollo.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "8",
+      "category": "platos-a-la-carta",
+      "name": "Pechuga a la Plancha",
+      "description": "Pechuga de pollo preparada a la plancha.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "9",
+      "category": "platos-a-la-carta",
+      "name": "Bisteck a lo Pobre",
+      "description": "Bisteck servido a lo pobre.",
+      "price": 18.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "10",
+      "category": "platos-a-la-carta",
+      "name": "Chuleta de Chancho + Patacones",
+      "description": "Chuleta de chancho acompañada con patacones.",
+      "price": 20.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "11",
+      "category": "platos-a-la-carta",
+      "name": "Cecina c/ Patacones",
+      "description": "Cecina acompañada con patacones.",
+      "price": 18.00,
+      "image": "",
+      "labels": ["Recomendado"],
+      "available": true
+    },
+    {
+      "id": "12",
+      "category": "platos-a-la-carta",
+      "name": "Cecina + Chorizo c/ Patacones",
+      "description": "Cecina y chorizo acompañados con patacones.",
+      "price": 20.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "13",
+      "category": "platos-a-la-carta",
+      "name": "Apanado de Paiche",
+      "description": "Paiche apanado.",
+      "price": 18.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "14",
+      "category": "platos-a-la-carta",
+      "name": "Chicharrón de Paiche",
+      "description": "Chicharrón preparado con paiche.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "15",
+      "category": "platos-a-la-carta",
+      "name": "Chicharrón de Pollo",
+      "description": "Chicharrón preparado con pollo.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "16",
+      "category": "platos-a-la-carta",
+      "name": "Aeropuerto de Pollo",
+      "description": "Aeropuerto preparado con pollo.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "17",
+      "category": "platos-a-la-carta",
+      "name": "Aeropuerto de Res",
+      "description": "Aeropuerto preparado con carne de res.",
+      "price": 15.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "18",
+      "category": "platos-a-la-carta",
+      "name": "Aeropuerto Especial",
+      "description": "Aeropuerto especial de la casa.",
+      "price": 20.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "19",
+      "category": "alitas",
+      "name": "3 Alitas",
+      "description": "Incluye chaufa, papas fritas y ensalada. Sabores a elegir: acevichadas, BBQ, búfalo, salsa de cocona o arrebozadas.",
+      "price": 10.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "20",
+      "category": "alitas",
+      "name": "6 Alitas",
+      "description": "Incluye chaufa, papas fritas y ensalada. Sabores a elegir: acevichadas, BBQ, búfalo, salsa de cocona o arrebozadas.",
+      "price": 18.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "21",
+      "category": "alitas",
+      "name": "12 Alitas",
+      "description": "Incluye chaufa, papas fritas y ensalada. Sabores a elegir: acevichadas, BBQ, búfalo, salsa de cocona o arrebozadas.",
+      "price": 32.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "22",
+      "category": "alitas",
+      "name": "16 Alitas",
+      "description": "Incluye chaufa, papas fritas y ensalada. Sabores a elegir: acevichadas, BBQ, búfalo, salsa de cocona o arrebozadas.",
+      "price": 45.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "23",
+      "category": "alitas",
+      "name": "Salchi Alitas",
+      "description": "6 alitas acompañadas con salchipapa y chaufa.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "24",
+      "category": "pollo-broaster",
+      "name": "Pierna",
+      "description": "Presa de pollo broaster.",
+      "price": 7.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "25",
+      "category": "pollo-broaster",
+      "name": "Entrepierna",
+      "description": "Presa de pollo broaster.",
+      "price": 7.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "26",
+      "category": "pollo-broaster",
+      "name": "Pecho",
+      "description": "Presa de pecho de pollo broaster.",
+      "price": 8.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "27",
+      "category": "caldo-de-gallina",
+      "name": "Ala - Espinazo",
+      "description": "Caldo de gallina con ala o espinazo.",
+      "price": 8.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "28",
+      "category": "caldo-de-gallina",
+      "name": "Pierna - Entrepierna",
+      "description": "Caldo de gallina con pierna o entrepierna.",
+      "price": 9.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "29",
+      "category": "caldo-de-gallina",
+      "name": "Pecho - Rabadilla",
+      "description": "Caldo de gallina con pecho o rabadilla.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "30",
+      "category": "bebidas-heladas",
+      "name": "Ref. de Maracuyá (Jarra)",
+      "description": "Jarra de refresco de maracuyá.",
+      "price": 10.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "31",
+      "category": "bebidas-heladas",
+      "name": "Vaso de Refresco",
+      "description": "Vaso de refresco.",
+      "price": 2.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "32",
+      "category": "bebidas-heladas",
+      "name": "Inka Cola / Coca Cola (Personal)",
+      "description": "Gaseosa personal Inka Cola o Coca Cola.",
+      "price": 4.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "33",
+      "category": "bebidas-heladas",
+      "name": "Inka Cola / Coca Cola (3Lt)",
+      "description": "Gaseosa Inka Cola o Coca Cola de 3 litros.",
+      "price": 18.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "34",
+      "category": "bebidas-heladas",
+      "name": "Guaraná",
+      "description": "Gaseosa Guaraná.",
+      "price": 2.50,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "35",
+      "category": "bebidas-heladas",
+      "name": "Agua Mineral",
+      "description": "Agua mineral.",
+      "price": 2.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    }
+  ]
+}
